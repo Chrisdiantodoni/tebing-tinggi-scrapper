@@ -1,0 +1,15 @@
+__pycache__/
+.DS_Store
+output.zip
+output/
+smoke-output/
+
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.svg
+*.bmp
+*.tiff
+*.ico
